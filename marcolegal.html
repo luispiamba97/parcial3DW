@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marco Legal - Fundación Herman Rivas Urrea</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+  <!-- TOP BAR & NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white shadow-md">
+    <div class="bg-[#03592E] text-white text-xs py-1.5 px-4">
+      <div class="max-w-7xl mx-auto flex justify-between items-center">
+        <div class="flex items-center space-x-4">
+          <span><i class="fas fa-envelope mr-1"></i> fundacion@orgruh.com</span>
+          <span class="hidden md:inline"><i class="fas fa-phone mr-1"></i> +57  (317) 364 8594</span>
+        </div>
+        <div class="flex items-center space-x-3">
+          <a href="#" class="hover:text-amber-200 transition"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="hover:text-amber-200 transition"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:text-amber-200 transition"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="hover:text-amber-200 transition"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center space-x-3">
+        <div class="w-12 h-12 bg-brand-white text-white rounded-xl flex items-center justify-center font-bold text-2xl shadow-md group-hover:bg-brand-gold transition-colors">
+                        <img src="img/logoFundacion.png" alt="Logo Fundación">
+        </div>
+        <div>
+          <span class="font-bold text-lg text-black-900 block leading-tight">Fundación</span>
+          <span class="text-xs text-[#E69C24] font-semibold tracking-wider uppercase block">Herman Rivas Urrea</span>
+        </div>
+      </a>
+
+      <ul class="hidden md:flex space-x-6 lg:space-x-8 font-medium text-gray-700">
+        <li><a href="index.html" class="hover:text-amber-600 transition">Inicio</a></li>
+        <li><a href="index.html#nosotros" class="hover:text-amber-600 transition">Nosotros</a></li>
+        <li><a href="oferta.html" class="hover:text-amber-600 transition">Oferta Académica</a></li>
+        <li><a href="marcolegal.html" class="text-[#E69C24] font-bold border-b-2 border-amber-600 pb-1">Marco Legal</a></li>
+        <li><a href="index.html#noticias" class="hover:text-amber-600 transition">Noticias</a></li>
+        <li><a href="index.html#galeria" class="hover:text-amber-600 transition">Galería</a></li>
+        <li><a href="index.html#contacto" class="hover:text-amber-600 transition">Contáctenos</a></li>
+      </ul>
+
+      <button id="mobile-menu-btn" class="md:hidden text-gray-700 text-2xl focus:outline-none">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+
+    <!-- Menú Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-4 space-y-2">
+      <a href="index.html" class="block py-2 text-gray-700 hover:text-amber-600">Inicio</a>
+      <a href="index.html#nosotros" class="block py-2 text-gray-700 hover:text-amber-600">Nosotros</a>
+      <a href="oferta.html" class="block py-2 text-gray-700 hover:text-amber-600">Oferta Académica</a>
+      <a href="marcolegal.html" class="block py-2 text-amber-600 font-bold">Marco Legal</a>
+      <a href="index.html#noticias" class="block py-2 text-gray-700 hover:text-amber-600">Noticias</a>
+      <a href="index.html#galeria" class="block py-2 text-gray-700 hover:text-amber-600">Galería</a>
+      <a href="index.html#contacto" class="block py-2 text-gray-700 hover:text-amber-600">Contáctenos</a>
+    </div>
+  </header>
+
+  <!-- BANNER ESTÁTICO DE ANCHO COMPLETO -->
+  <section class="w-full relative h-[320px] md:h-[420px] overflow-hidden bg-gray-900">
+    <img src="img/marcolegal.png" class="w-full h-full object-cover opacity-95" alt="Marco Legal Fundación">
+    <div class="absolute inset-0 flex flex-col justify-center items-center text-center text-white px-4">
+      <h1 class="text-3xl md:text-5xl font-bold uppercase tracking-wider mb-3"></h1>
+      <p class="text-amber-200 max-w-2xl text-sm md:text-base"></p>
+    </div>
+  </section>
+
+  <!-- SECCIÓN ARCHIVOS DOCUMENTALES -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900">Documentación Oficial</h2>
+        <p class="text-gray-600 mt-2">Consulte en línea los estatutos, informes de gestión y estados financieros.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- DOCUMENTO 1 -->
+        <div class="bg-white rounded-xl shadow-md border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition">
+          <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl mb-4">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h3 class="font-bold text-gray-900 text-lg mb-2">Estatutos de la Fundación</h3>
+          <p class="text-gray-500 text-xs mb-6 flex-grow">Reglamento interno, objetivos de la entidad y normatividad constitutiva.</p>
+          <button onclick="openPdfModal('Estatutos de la Fundación', 'documentos/7 ESTATUTOSFUNDACIONHERMANRIVASURREA.pdf')" class="w-full bg-amber-600 text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-amber-700 transition flex items-center justify-center space-x-2">
+            <i class="fas fa-eye"></i>
+            <span>Ver Documento</span>
+          </button>
+        </div>
+
+        <!-- DOCUMENTO 2 -->
+        <div class="bg-white rounded-xl shadow-md border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition">
+          <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl mb-4">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h3 class="font-bold text-gray-900 text-lg mb-2">Infome de Gestión</h3>
+          <p class="text-gray-500 text-xs mb-6 flex-grow">Registro Único Tributario y certificado de existencia y representación legal.</p>
+          <button onclick="openPdfModal('Informe de Gestión', 'documentos/INFORME DE GESTION PARA LA DIAN 2025.pdf')" class="w-full bg-amber-600 text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-amber-700 transition flex items-center justify-center space-x-2">
+            <i class="fas fa-eye"></i>
+            <span>Ver Documento</span>
+          </button>
+        </div>
+
+        <!-- DOCUMENTO 3 -->
+        <div class="bg-white rounded-xl shadow-md border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition">
+          <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl mb-4">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h3 class="font-bold text-gray-900 text-lg mb-2">Estados Financieros</h3>
+          <p class="text-gray-500 text-xs mb-6 flex-grow">Informe contable del último ejercicio fiscal, balance general y transparencias.</p>
+          <button onclick="openPdfModal('Estados Financieros', 'documentos/ESTADO DE LA SITUACION FINANCIERA FUNDACION HERMAN RIVAS URREA 2025.pdf')" class="w-full bg-amber-600 text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-amber-700 transition flex items-center justify-center space-x-2">
+            <i class="fas fa-eye"></i>
+            <span>Ver Documento</span>
+          </button>
+        </div>
+
+        <!-- DOCUMENTO 4   -->
+        <div class="bg-white rounded-xl shadow-md border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition">
+          <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl mb-4">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h3 class="font-bold text-gray-900 text-lg mb-2">RUT</h3>
+          <p class="text-gray-500 text-xs mb-6 flex-grow">Certificación del Régimen Unico Tributario otorgado por la DIAN.</p>
+          <button onclick="openPdfModal('Certificado RUT', 'documentos/RUT.pdf')" class="w-full bg-amber-600 text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-amber-700 transition flex items-center justify-center space-x-2">
+            <i class="fas fa-eye"></i>
+            <span>Ver Documento</span>
+          </button>
+        </div>
+      
+
+      </div>
+
+      <br>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- DOCUMENTO 5 -->
+        <div class="bg-white rounded-xl shadow-md border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition">
+          <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl mb-4">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h3 class="font-bold text-gray-900 text-lg mb-2">Certificado Antecedentes Judiciales </h3>
+          <p class="text-gray-500 text-xs mb-6 flex-grow">Certificado Antecedentes Judiciales de Miembros de la Junta Directiva.</p>
+          <button onclick="openPdfModal('Certificado Antecedentes Judiciales', 'documentos/CERTIFICADO DE ANTECEDENTES JUDICIALES MIEMBROS JUNTA DIRECTIVA.pdf')" class="w-full bg-amber-600 text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-amber-700 transition flex items-center justify-center space-x-2">
+            <i class="fas fa-eye"></i>
+            <span>Ver Documento</span>
+          </button>
+        </div>
+
+        <!-- DOCUMENTO 6 -->
+        <div class="bg-white rounded-xl shadow-md border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition">
+          <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl mb-4">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h3 class="font-bold text-gray-900 text-lg mb-2">Acta de Asamblea 2025</h3>
+          <p class="text-gray-500 text-xs mb-6 flex-grow">Acta de Asamblea General aprobación de Reinversión 2025 FHRU.</p>
+          <button onclick="openPdfModal('Acta de Asamblea 2025', 'documentos/ACTA DE ASAMBLEA GENERAL APROBACION REINVERSION 2025 FHRU.pdf')" class="w-full bg-amber-600 text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-amber-700 transition flex items-center justify-center space-x-2">
+            <i class="fas fa-eye"></i>
+            <span>Ver Documento</span>
+          </button>
+        </div>
+
+        <!-- DOCUMENTO 7 -->
+        <div class="bg-white rounded-xl shadow-md border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition">
+          <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl mb-4">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h3 class="font-bold text-gray-900 text-lg mb-2">Certificación y Cumplimiento</h3>
+          <p class="text-gray-500 text-xs mb-6 flex-grow">Certificación y Cumplimiento de Representante Legal y Revisor Fiscal</p>
+          <button onclick="openPdfModal('Certificación y Cumplimiento', 'documentos/CERTIFICACION DE CUMPLIMIENTO REPRESENTANTE LEGAL Y REVISOR FISCAL.pdf')" class="w-full bg-amber-600 text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-amber-700 transition flex items-center justify-center space-x-2">
+            <i class="fas fa-eye"></i>
+            <span>Ver Documento</span>
+          </button>
+        </div>
+
+        <!-- DOCUMENTO 8
+        <div class="bg-white rounded-xl shadow-md border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition">
+          <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-2xl mb-4">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h3 class="font-bold text-gray-900 text-lg mb-2">RUT</h3>
+          <p class="text-gray-500 text-xs mb-6 flex-grow">Certificación del Régimen Unico Tributario otorgado por la DIAN.</p>
+          <button onclick="openPdfModal('Certificado RUT', 'documentos/RUT.pdf')" class="w-full bg-amber-600 text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-amber-700 transition flex items-center justify-center space-x-2">
+            <i class="fas fa-eye"></i>
+            <span>Ver Documento</span>
+          </button>
+        </div>-->
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL / VISOR FLOTANTE PARA PDF -->
+  <div id="pdf-modal" class="fixed inset-0 bg-black bg-opacity-75 z-50 flex items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-xl shadow-2xl w-full max-w-5xl h-[85vh] flex flex-col overflow-hidden relative">
+      
+      <!-- Cabecera del Modal -->
+      <div class="bg-gray-900 text-white px-6 py-4 flex justify-between items-center select-none">
+        <div class="flex items-center space-x-2">
+          <i class="fas fa-file-alt text-amber-500"></i>
+          <h3 id="pdf-modal-title" class="font-bold text-lg truncate max-w-md">Documento</h3>
+        </div>
+        <div class="flex items-center space-x-3">
+          <span class="text-xs text-gray-400 hidden sm:inline"><i class="fas fa-lock text-amber-500 mr-1"></i> Modo Solo Lectura</span>
+          <button onclick="closePdfModal()" class="text-gray-400 hover:text-white text-2xl focus:outline-none">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Capa contenedora del Iframe con protección Anti-Copia/Selección -->
+      <div class="flex-grow w-full h-full bg-gray-200 relative no-select">
+        <iframe id="pdf-iframe" class="w-full h-full border-0" src=""></iframe>
+        <!-- Capa protectora superior para bloquear clic derecho -->
+        <div class="absolute inset-0 pointer-events-none" style="background: transparent;"></div>
+      </div>
+
+      <!-- Pie del Modal -->
+      <div class="bg-gray-100 px-6 py-3 border-t text-xs text-gray-500 flex justify-between items-center">
+        <span>Fundación Herman Rivas Urrea - Documento Oficial</span>
+        <button onclick="closePdfModal()" class="bg-gray-800 text-white px-4 py-1.5 rounded hover:bg-gray-700 transition">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#03592E] text-gray-300 py-8 mt-auto relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:flex md:justify-between md:items-center">
+      <p class="text-sm">&copy; 2026 Fundación Herman Rivas Urrea. Todos los derechos reservados.</p>
+    </div>
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-amber-600 text-white p-3 rounded-full shadow-lg hover:bg-amber-700 transition hidden z-40">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
