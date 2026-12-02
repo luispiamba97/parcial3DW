@@ -169,8 +169,8 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       // REEMPLAZA ESTAS DOS VARIABLES CON TUS CLAVES OBTENIDAS
-      const serviceID = 'service_crxflfb';
-      const templateID = 'template_rzr6a1b';
+      const serviceID = 'service_zz7oqcs';
+      const templateID = 'template_amxfvos';
 
       emailjs.sendForm(serviceID, templateID, this)
         .then(() => {
