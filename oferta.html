@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Oferta Académica - Fundación Herman Rivas Urrea</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+  <!-- TOP BAR & NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white shadow-md">
+    <div class="bg-[#03592E] text-white text-xs py-1.5 px-4">
+      <div class="max-w-7xl mx-auto flex justify-between items-center">
+        <div class="flex items-center space-x-4">
+          <span><i class="fas fa-envelope mr-1"></i> fundacion@orgruh.com</span>
+          <span class="hidden md:inline"><i class="fas fa-phone mr-1"></i> +57  (317) 364 8594</span>
+        </div>
+        <div class="flex items-center space-x-3">
+          <a href="https://web.facebook.com/fundacionhermanrivasurrea" target="_blank" class="hover:text-amber-200 transition"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/fundacionhermanrivasurrea/" target="_blank" class="hover:text-amber-200 transition"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:text-amber-200 transition"><i class="fab fa-youtube"></i></a>
+          <a href="https://api.whatsapp.com/send/?phone=573173648594&text&type=phone_number&app_absent=0" target="_blank" class="hover:text-amber-200 transition"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center space-x-3">
+        <div class="w-12 h-12 bg-white text-white font-bold text-2xl flex items-center justify-center rounded-lg shadow-md">
+          <img src="img/logoFundacion.png">
+        </div>
+        <div>
+          <span class="font-bold text-lg text-[#03592E] block leading-tight">Fundación</span>
+          <span class="text-xs text-[#E69C24] font-semibold tracking-wider uppercase block">Herman Rivas Urrea</span>
+        </div>
+      </a>
+
+      <ul class="hidden md:flex space-x-8 font-medium text-gray-700">
+        <li><a href="index.html" class="hover:text-amber-600 transition">Inicio</a></li>
+        <li><a href="index.html#nosotros" class="hover:text-amber-600 transition">Nosotros</a></li>
+        <li><a href="oferta.html" class="text-amber-600 font-bold border-b-2 border-amber-600 pb-1">Oferta Académica</a></li>
+        <li><a href="index.html#noticias" class="hover:text-amber-600 transition">Noticias</a></li>
+        <li><a href="index.html#galeria" class="hover:text-amber-600 transition">Galería</a></li>
+        <li><a href="index.html#contacto" class="hover:text-amber-600 transition">Contáctenos</a></li>
+      </ul>
+
+      <button id="mobile-menu-btn" class="md:hidden text-gray-700 text-2xl focus:outline-none">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- BANNER CABECERA -->
+  <section class="bg-white text-white py-12">
+    <img src="img/ofertaAcademica.jpg" alt="">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h1 class="text-4xl font-bold mb-2"></h1>
+      <p class="text-amber-100 max-w-2xl mx-auto"></p>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DE CURSOS COMPLETO -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- BUSCADOR -->
+      <div class="mb-10 max-w-md mx-auto">
+        <div class="relative">
+          <input type="text" id="course-search" placeholder="Buscar curso o capacitación..." class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+          <i class="fas fa-search absolute left-3 top-3.5 text-gray-400"></i>
+        </div>
+      </div>
+
+      <!-- GRID DE CURSOS -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="courses-grid">
+        
+        <!-- Curso 1 -->
+        <div class="course-card bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop" class="w-full h-48 object-cover" alt="Informática">
+          <div class="p-6">
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Sistemas</span>
+            <h3 class="text-xl font-bold text-gray-900 mt-2">Barbería y Cortes Americanos incluye Colorimetría para Barberos.</h3>
+            <p class="text-gray-600 text-sm mt-2">Horario: Miercoles<br> Grupo AM: 8:30 AM - 12:30 PM <br> Grupo PM: 01:00 PM - 05:00 PM<br> Sabados: 08:00 AM - 12:00 PM.</p>
+            <div class="mt-4 pt-4 border-t flex justify-between text-xs text-gray-500">
+              <span><i class="far fa-clock mr-1"></i> 40 Horas</span>
+              <span><i class="fas fa-user-check mr-1"></i> Incluye Certificado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 2 -->
+        <div class="course-card bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&auto=format&fit=crop" class="w-full h-48 object-cover" alt="Emprendimiento">
+          <div class="p-6">
+            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">Negocios</span>
+            <h3 class="text-xl font-bold text-gray-900 mt-2">Gestión de Microempresas</h3>
+            <p class="text-gray-600 text-sm mt-2">Aprende a estructurar tu plan de negocio, finanzas básicas y estrategias de ventas.</p>
+            <div class="mt-4 pt-4 border-t flex justify-between text-xs text-gray-500">
+              <span><i class="far fa-clock mr-1"></i> 30 Horas</span>
+              <span><i class="fas fa-user-check mr-1"></i> Incluye Certificado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 3 -->
+        <div class="course-card bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&auto=format&fit=crop" class="w-full h-48 object-cover" alt="Manicure Básico">
+          <div class="p-6">
+            <span class="bg-pink-100 text-pink-800 text-xs font-semibold px-2.5 py-0.5 rounded">Estética</span>
+            <h3 class="text-xl font-bold text-gray-900 mt-2">Manicure y Pedicure Básico</h3>
+            <p class="text-gray-600 text-sm mt-2">Aprende desde cero el cuidado integral de manos y pies, preparación de uñas y esmaltado tradicional[cite: 3].</p>
+            <div class="mt-4 pt-4 border-t flex justify-between text-xs text-gray-500">
+              <span><i class="far fa-clock mr-1"></i> 24 Horas</span>
+              <span><i class="fas fa-user-check mr-1"></i> Incluye Certificado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 4 -->
+        <div class="course-card bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&auto=format&fit=crop" class="w-full h-48 object-cover" alt="Manicure Avanzado">
+          <div class="p-6">
+            <span class="bg-pink-100 text-pink-800 text-xs font-semibold px-2.5 py-0.5 rounded">Estética Avanzada</span>
+            <h3 class="text-xl font-bold text-gray-900 mt-2">Manicure y Pedicure Avanzado</h3>
+            <p class="text-gray-600 text-sm mt-2">Perfecciona técnicas de manicura combinada, uso de dril/torno y esmaltado de alta precisión[cite: 3].</p>
+            <div class="mt-4 pt-4 border-t flex justify-between text-xs text-gray-500">
+              <span><i class="far fa-clock mr-1"></i> 36 Horas</span>
+              <span><i class="fas fa-user-check mr-1"></i> Incluye Certificado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 5 -->
+        <div class="course-card bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-lg transition">
+          <img src="img/peluqeriaPeinados_2.png" class="w-full h-48 object-cover" alt="Peluquería">
+          <div class="p-6">
+            <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded">Belleza</span>
+            <h3 class="text-xl font-bold text-gray-900 mt-2">Peluquería, Peinados y Colorimetría</h3>
+            <p class="text-gray-600 text-sm mt-2">Cortes modernos, estilos para eventos y la ciencia del color para transformaciones capilares[cite: 3].</p>
+            <div class="mt-4 pt-4 border-t flex justify-between text-xs text-gray-500">
+              <span><i class="far fa-clock mr-1"></i> 60 Horas</span>
+              <span><i class="fas fa-user-check mr-1"></i> Incluye Certificado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 6 -->
+        <div class="course-card bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&auto=format&fit=crop" class="w-full h-48 object-cover" alt="Mantenimiento de PC">
+          <div class="p-6">
+            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Sistemas</span>
+            <h3 class="text-xl font-bold text-gray-900 mt-2">Mantenimiento de Computadores</h3>
+            <p class="text-gray-600 text-sm mt-2">Diagnóstico, ensamblaje, instalación de sistemas operativos y solución de fallas básicas.</p>
+            <div class="mt-4 pt-4 border-t flex justify-between text-xs text-gray-500">
+              <span><i class="far fa-clock mr-1"></i> 40 Horas</span>
+              <span><i class="fas fa-user-check mr-1"></i> Incluye Certificado</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BOTÓN REGRESO -->
+      <div class="text-center mt-12">
+        <a href="index.html" class="inline-flex items-center space-x-2 bg-gray-200 text-gray-800 font-semibold px-6 py-3 rounded-lg hover:bg-gray-300 transition">
+          <i class="fas fa-arrow-left"></i>
+          <span>Volver al Inicio</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 py-8 mt-auto relative">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p class="text-sm">&copy; 2026 Fundación Herman Rivas Urrea. Todos los derechos reservados.</p>
+    </div>
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-amber-600 text-white p-3 rounded-full shadow-lg hover:bg-amber-700 transition hidden">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
