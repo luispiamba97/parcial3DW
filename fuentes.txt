@@ -1,0 +1,21 @@
+VERDE
+
+	bg-[#03592E]
+
+VERDE 2
+	
+	bg-[#138140]
+	
+AMARILLO
+
+	bg-[#E69C24]
+
+------ T E X T -----------
+
+AMARILLO
+
+	text-[#E69C24]
+
+VERDE
+
+	text-[#03592E]
